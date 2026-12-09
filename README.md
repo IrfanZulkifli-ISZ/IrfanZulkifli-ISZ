@@ -1,7 +1,7 @@
 ### Hi, I'm Irfan Syahiran Zulkifli 
 Software developer, indie game creator, and pixel artist building tools, automation pipelines, and games under **Ivan S. Zephyr**.
 
-🔗 **Links:** [itch.io Games & Assets](https://ivanzephyr02.itch.io) • [YouTube / Devlogs](www.youtube.com/@IvanZephyr02) • [Contact](irfanqiffly@gmail.com)
+🔗 **Links:** [itch.io Games & Assets](https://ivanzephyr02.itch.io) • [YouTube / Devlogs](https://www.youtube.com/@IvanZephyr02) • [Contact](mailto:irfanqiffly@gmail.com)
 
 ---
 
